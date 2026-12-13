@@ -1,4 +1,21 @@
 # DOC-05-DMP: Deployment and Maintenance Plan
+
+| Field | Value |
+| :--- | :--- |
+| **Document Title** | Deployment and Maintenance Plan |
+| **Document ID** | DOC-05-DMP |
+| **Version** | 1.0 |
+| **Project** | Student Management System (SMS) |
+| **Course / Team** | CSE 220 – LogicLabs |
+| **Author** | Aarya Upreti |
+| **Stakeholder** | Product Owner / College Management |
+| **Reviewed By** | [Teammate Name, Role] |
+| **Approved By** | Gaman Aryal (Instructor) |
+| **Created On** | December 13, 2026 |
+| **Last Updated** | December 13, 20216 |
+| **Status** | Under Review |
+| **Change Description** | Initial version of deployment steps, rollback procedure, and maintenance schedule |
+
 **Project:** Student Management System (SMS)  
 **Course:** CSE 220 – Software Engineering (Scrum Group Project)  
 **Team Name:** LogicLabs  
@@ -46,3 +63,9 @@ This document outlines the deployment strategy, environment setup, release verif
 | **Security & Dependency Patching** | Monthly | Dev / QA Lead | Apply critical security patches within 72 hours |
 | **Critical Bug Resolution (Severity 1)** | As needed | Team LogicLabs | Hotfix deployed within 24 hours |
 | **Minor UI / Enhancement Requests** | Per Sprint | Product Owner & Scrum Team | Prioritized in Product Backlog for V-1.1+ |
+
+## Version History
+
+| Version | Date | Author | What Changed |
+| :--- | :--- | :--- | :--- |
+| 1.0 | December 13, 2026 | Aarya Upreti | Initial Deployment and Maintenance Plan created for Student Management System |
