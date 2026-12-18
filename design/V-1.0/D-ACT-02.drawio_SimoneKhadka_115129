@@ -1,0 +1,113 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Staff Activity Diagram" id="staffact">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1000" pageHeight="880" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;fontColor=#333333;" value="Staff Activity Diagram" vertex="1">
+          <mxGeometry height="30" width="400" x="300" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="ellipse;fillColor=#333333;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="485" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="login" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=13;" value="Log in" vertex="1">
+          <mxGeometry height="40" width="140" x="430" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;fontSize=12;" value="Authenticated?" vertex="1">
+          <mxGeometry height="80" width="130" x="435" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="fork" parent="1" style="rounded=0;fillColor=#333333;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="10" width="700" x="150" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="add" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=13;" value="Add student" vertex="1">
+          <mxGeometry height="40" width="150" x="145" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="modify" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=13;" value="Modify student" vertex="1">
+          <mxGeometry height="40" width="150" x="145" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="take" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;fontSize=13;" value="Take attendance" vertex="1">
+          <mxGeometry height="40" width="150" x="325" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="manageAtt" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;fontSize=13;" value="Manage attendance" vertex="1">
+          <mxGeometry height="40" width="150" x="325" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="report" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=2;fontSize=13;" value="Generate report" vertex="1">
+          <mxGeometry height="40" width="150" x="525" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="leave" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=2;fontSize=13;" value="Manage leave" vertex="1">
+          <mxGeometry height="40" width="150" x="705" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="cancel" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=2;fontSize=13;" value="Cancel / Accept leave" vertex="1">
+          <mxGeometry height="40" width="150" x="705" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="join" parent="1" style="rounded=0;fillColor=#333333;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="10" width="700" x="150" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="logout" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=13;" value="Log out" vertex="1">
+          <mxGeometry height="40" width="140" x="430" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="shape=endState;fillColor=#333333;strokeColor=#333333;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="480" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeWidth=2;" target="login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="login" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeWidth=2;" target="auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="auth" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeWidth=2;fontStyle=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="login" value="Invalid">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="245" />
+              <mxPoint x="680" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="auth" style="endArrow=block;endFill=1;strokeWidth=2;fontStyle=1;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;" target="fork" value="Valid">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="fork" style="endArrow=block;endFill=1;strokeWidth=2;exitX=0.1;exitY=1;entryX=0.5;entryY=0;" target="add">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" edge="1" parent="1" source="fork" style="endArrow=block;endFill=1;strokeWidth=2;exitX=0.357;exitY=1;entryX=0.5;entryY=0;" target="take">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="fork" style="endArrow=block;endFill=1;strokeWidth=2;exitX=0.643;exitY=1;entryX=0.5;entryY=0;" target="report">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" edge="1" parent="1" source="fork" style="endArrow=block;endFill=1;strokeWidth=2;exitX=0.9;exitY=1;entryX=0.5;entryY=0;" target="leave">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" edge="1" parent="1" source="add" style="endArrow=block;endFill=1;strokeWidth=2;" target="modify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" edge="1" parent="1" source="take" style="endArrow=block;endFill=1;strokeWidth=2;" target="manageAtt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" edge="1" parent="1" source="leave" style="endArrow=block;endFill=1;strokeWidth=2;" target="cancel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j1" edge="1" parent="1" source="modify" style="endArrow=block;endFill=1;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.1;entryY=0;" target="join">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j2" edge="1" parent="1" source="manageAtt" style="endArrow=block;endFill=1;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.357;entryY=0;" target="join">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j3" edge="1" parent="1" source="report" style="endArrow=block;endFill=1;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.643;entryY=0;" target="join">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j4" edge="1" parent="1" source="cancel" style="endArrow=block;endFill=1;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.9;entryY=0;" target="join">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o1" edge="1" parent="1" source="join" style="endArrow=block;endFill=1;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="logout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o2" edge="1" parent="1" source="logout" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeWidth=2;" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
