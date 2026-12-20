@@ -1,1 +1,1 @@
-Folder for project management files and screenshots
+Project management deliverables (DOC-04-VC, Gantt chart, Trello exports and screenshots).
